@@ -65,7 +65,6 @@
 • 🎵 [Музыка для видео](https://youtube.com/playlist?list=PLuN0AHwqNaluuNvvZQ9T8HXt0ogvzC0Xm&si=qmuRwiphPrN96J1p)\
 • 🏮 [Фоны для видео](https://youtube.com/playlist?list=PLuN0AHwqNalsfJESTWpDBtu6kYtpXCdZ8&si=jriGn2EJWtfJfme6)\
 • 🐕 [CCode туториалы](https://youtube.com/playlist?list=PLuN0AHwqNalsQ9JfqR7uOk8Okv4luvohY&si=zcQ09ilymeR4YeJP)\
-• 📀 [SPРМ Дема](https://play.catrobat.org/a5fc5ddcd8a2/index.html#8d9805d0-24d0-4e81-968e-933b81973291)\
 • 📑 [Стикер Пак](https://t.me/addstickers/LOLOG228)\
 • 📀 [GoreForge](https://discord.gg/PTTbpNsXTE)\
 • 🤖 [Что за боты?](https://telegra.ph/Boty-Pr%C3%B8belnyj-CHata-11-10E)\
