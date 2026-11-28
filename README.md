@@ -36,7 +36,7 @@
 • 🗑️ [Трешбокс](https://trashbox.ru/topics/192503/old-horizons)\
 • 🎮 [itch.io](https://gap-apk.itch.io/old-horizons)\
 • 🐱 [GitHub](https://github.com/One-Studio-SPGD/Old-Horizons)\
-• ✒️ [Zoro Game Store](https://zoro-game.store/game.html?id=52)\
+• ✒️ [Zoro Game Store](https://zoro-game.store/game?id=game_6b07b38682854)\
 • ⚡ [Game Jolt](https://gamejolt.com/games/oldhorizons/992533)\
 • 🔋 [RuStore](https://www.rustore.ru/catalog/app/com.oldhorizons.app)
 
@@ -53,7 +53,6 @@
 
 # ‧₊˚✧[Другое]✧˚₊‧
 • 🥀 [One Studio](https://github.com/One-Studio-SPGD)\
-• ⏱️ [One Studio Catrobat](https://share.catrobat.org/app/studio/bbad8916-09a1-444d-85b7-bcb63c1f6797)\
 • 🤖 [Бот](https://t.me/gapapkbot)\
 • 👨🏻‍⚖️ [Прøбе́льный Чат](https://t.me/GapZipChat)\
 • 🔭 [Old Horizons Chat](https://t.me/oldhorizonschat)\
@@ -67,9 +66,7 @@
 • 🐕 [CCode туториалы](https://youtube.com/playlist?list=PLuN0AHwqNalsQ9JfqR7uOk8Okv4luvohY&si=zcQ09ilymeR4YeJP)\
 • 📑 [Стикер Пак](https://t.me/addstickers/LOLOG228)\
 • 📀 [GoreForge](https://discord.gg/PTTbpNsXTE)\
-• 🤖 [Что за боты?](https://telegra.ph/Boty-Pr%C3%B8belnyj-CHata-11-10E)\
 • 🍀 [Скачать SRP](https://play.google.com/store/apps/details?id=com.joyjetgames.ragbollstickimanssanbdox)
 
 <img width="1917" height="1080" alt="Фон" src="https://github.com/user-attachments/assets/9378ca91-b4c9-487f-9f75-f1249811cfbf" />
 <hr>
-
