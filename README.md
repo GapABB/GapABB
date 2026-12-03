@@ -60,7 +60,7 @@
 • 🟡 [Geometry Dash](https://gdbrowser.com/u/gapzip)\
 • 📶 Cells: Пробел_zip\
 • GB27: Прøбе́л\
-• 🐱 [NewCatroid](https://newcatroid.mindpy.dev/profile/867)\
+• 🐱 [NewCatroid](https://newcatroid.mindpy.dev/profile/867)
 
 <img width="1920" height="1080" alt="1000914721" src="https://github.com/user-attachments/assets/6ca18f25-a4af-4db7-8d64-5d115a0bfba9" />
 
