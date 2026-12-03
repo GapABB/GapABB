@@ -51,6 +51,19 @@
 
 <img width="1280" height="1280" alt="1000860507" src="https://github.com/user-attachments/assets/841be683-d090-46ee-83b2-8fe857478c92" />
 
+# ‧₊˚✧[Другие аки]✧˚₊‧
+• ⚡ [Game Jolt](https://gamejolt.com/@GapAPK)\
+• 🎮 [itch.io](https://gap-apk.itch.io/)\
+• ✒️ [Zoro Game Store](https://zoro-game.store/profile?nick=%F0%9F%AA%90%D0%9F%D1%80%C3%B8%D0%B1%D0%B5%CC%81%D0%BB%F0%9F%8E%A9)\
+• 🗑️ [Трешбокс](https://trashbox.ru/users/GapZIP/)\
+• 🍉 Melon Sandbox: Скрыт\
+• 🟡 [Geometry Dash](https://gdbrowser.com/u/gapzip)\
+• 📶 Cells: Пробел_zip\
+• GB27: Прøбе́л\
+• 🐱 [NewCatroid](https://newcatroid.mindpy.dev/profile/867)\
+
+<img width="1920" height="1080" alt="1000914721" src="https://github.com/user-attachments/assets/6ca18f25-a4af-4db7-8d64-5d115a0bfba9" />
+
 # ‧₊˚✧[Другое]✧˚₊‧
 • 🥀 [One Studio](https://github.com/One-Studio-SPGD)\
 • 🤖 [Бот](https://t.me/gapapkbot)\
