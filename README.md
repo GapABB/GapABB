@@ -78,7 +78,6 @@
 • 🏮 [Фоны для видео](https://youtube.com/playlist?list=PLuN0AHwqNalsfJESTWpDBtu6kYtpXCdZ8&si=jriGn2EJWtfJfme6)\
 • 🐕 [CCode туториалы](https://youtube.com/playlist?list=PLuN0AHwqNalsQ9JfqR7uOk8Okv4luvohY&si=zcQ09ilymeR4YeJP)\
 • 📑 [Стикер Пак](https://t.me/addstickers/LOLOG228)\
-• 📀 [GoreForge](https://discord.gg/PTTbpNsXTE)\
 • 🍀 [Скачать SRP](https://play.google.com/store/apps/details?id=com.joyjetgames.ragbollstickimanssanbdox)
 
 <img width="1917" height="1080" alt="Фон" src="https://github.com/user-attachments/assets/9378ca91-b4c9-487f-9f75-f1249811cfbf" />
