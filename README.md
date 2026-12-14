@@ -67,6 +67,7 @@
 # ‧₊˚✧[Другое]✧˚₊‧
 • 🥀 [One Studio](https://github.com/One-Studio-SPGD)\
 • 🤖 [Бот](https://t.me/gapapkbot)\
+• 📟 [NullSpace](https://t.me/EvgenyMatyushinBot)\
 • 👨🏻‍⚖️ [Прøбе́льный Чат](https://t.me/GapZipChat)\
 • 🔭 [Old Horizons Chat](https://t.me/oldhorizonschat)\
 • 📨 [Правила](https://t.me/Gap_Zip/1976)\
